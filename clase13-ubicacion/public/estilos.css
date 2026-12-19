@@ -1,0 +1,96 @@
+body { margin: 0; padding: 1rem; font-family: system-ui, sans-serif; }
+header { display: flex; justify-content: space-between; align-items: center; }
+#mapa { height: 60vh; border-radius: 0.5rem; }
+#ubicar { padding: 0.75rem 1rem; font-size: 1rem; }
+.online { color: #15803d; }
+.offline { color: #b91c1c; }
+/*modificaciones persoles  :) */
+:root {
+  --verde: #166534;
+  --verde-claro: #e8f3ea;
+  --texto: #1f2937;
+  --gris: #6b7280;
+  --borde: #d1d5db;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  padding: 1rem;
+  font-family: system-ui, sans-serif;
+  color: var(--texto);
+  background: #f5f7f5;
+}
+
+.contenedor { max-width: 960px; margin: 0 auto; }
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+h1 { margin: 0; font-size: 1.75rem; color: var(--verde); }
+.subtitulo { margin: 0.25rem 0 0; font-size: 0.85rem; color: var(--gris); }
+
+.insignia {
+  padding: 0.25rem 0.75rem;
+  border-radius: 999px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  background: #fff;
+  border: 1px solid currentColor;
+  white-space: nowrap;
+}
+
+.panel {
+  background: #fff;
+  border: 1px solid var(--borde);
+  border-radius: 0.75rem;
+  padding: 1rem;
+  margin-bottom: 1rem;
+}
+
+#ubicar {
+  padding: 0.75rem 1.25rem;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #fff;
+  background: var(--verde);
+  border: none;
+  border-radius: 0.5rem;
+  cursor: pointer;
+}
+#ubicar:hover { background: #14532d; }
+#ubicar:focus-visible { outline: 3px solid #86efac; outline-offset: 2px; }
+
+#info {
+  margin: 0.75rem 0 0;
+  padding: 0.6rem 0.8rem;
+  background: var(--verde-claro);
+  border-radius: 0.5rem;
+  font-weight: 500;
+}
+
+.privacidad { margin: 0.75rem 0 0; font-size: 0.85rem; color: var(--gris); }
+
+#mapa {
+  height: 60vh;
+  min-height: 320px;
+  border-radius: 0.75rem;
+  border: 1px solid var(--borde);
+}
+
+footer { margin-top: 0.75rem; font-size: 0.8rem; color: var(--gris); text-align: center; }
+footer a { color: var(--verde); }
+
+.online { color: #15803d; }
+.offline { color: #b91c1c; }
+
+@media (max-width: 480px) {
+  h1 { font-size: 1.4rem; }
+  #ubicar { width: 100%; }
+}
